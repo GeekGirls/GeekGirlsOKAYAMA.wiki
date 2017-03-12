@@ -1,3 +1,5 @@
+AUTHER: dj
+DATE:   2017-03-12
 *** 1. 更新内容を GeekGirlsOKAYAMA の GitHub リポジトリに push.
 *** 2. 契約しているサーバにログイン．
 + IPアドレス：160.16.207.48
