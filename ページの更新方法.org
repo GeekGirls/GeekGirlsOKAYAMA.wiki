@@ -1,0 +1,12 @@
+*** 1. 更新内容を GeekGirlsOKAYAMA の GitHub リポジトリに push.
+*** 2. 契約しているサーバにログイン．
++ IPアドレス：160.16.207.48
++ ID/PASS：geekgirls
+*** 3. GeekGirlsOKAYAMA のディレクトリに移動．
+#+BEGIN_SRC
+cd GeekGirlsOKAYAMA
+#+END_SRC
+*** 4. git pull
+#+BEGIN_SRC
+git pull origin master
+#+END_SRC
