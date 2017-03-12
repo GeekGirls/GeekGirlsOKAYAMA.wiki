@@ -1,0 +1,5 @@
++ さくらのレンタルサーバ管理ページ
+https://secure.sakura.ad.jp/vps/#/login
++ 「IPアドレスでログイン」タブを選択
+IP adress：160.16.207.48
+PASS     ：geekgirls7
