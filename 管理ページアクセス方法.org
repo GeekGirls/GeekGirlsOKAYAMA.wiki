@@ -3,3 +3,4 @@ https://secure.sakura.ad.jp/vps/#/login
 + 「IPアドレスでログイン」タブを選択
 IP adress：160.16.207.48
 PASS     ：geekgirls7
++ 解放ポートNo: 1227
